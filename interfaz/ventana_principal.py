@@ -254,9 +254,7 @@ class VentanaPrincipal(QMainWindow):
                           f"<br><small>{v.detalle}</small></p>")
         if sol.prediccion_rf:
             p = sol.prediccion_rf
-            lineas.append(f"<hr><small>El Random Forest había predicho {p['t_dias']:.2f} d y "
-                          f"{p['v_rel_kms']:.2f} km/s; el simulador es quien manda.<br>"
-                          f"Simulaciones usadas: {sol.n_simulaciones}.</small>")
+            lineas.append(f"Simulaciones usadas: {sol.n_simulaciones}.</small>")
         if not sol.verificaciones:
             lineas.append(f"<p>{sol.mensaje.replace(chr(10), '<br>')}</p>")
         self.txt_valid.setHtml("".join(lineas))
