@@ -114,21 +114,6 @@ ecuación de Tsiolkovski; `tiempo_norm = tiempo / tiempo máximo`. Los pesos est
 R² de la distancia mínima a la Luna 0.989 · acierto "llega / no llega" 95.9 % · error medio del
 tiempo de llegada 0.075 días · error medio de velocidad relativa 27 m/s.
 
-## Datos reales de misiones (PENDIENTE)
-
-El entrenamiento actual usa **solo simulaciones**. `datos/misiones_reales.csv` es una
-**plantilla**: la única fila incluida es un orden de magnitud típico (tipo Apolo), **no un dato
-verificado**. Para incorporar misiones reales:
-
-1. Añade filas a `misiones_reales.csv` (altitud, Δv de inyección translunar, tiempo hasta la
-   Luna, fuente) con cifras de fuentes oficiales y ejecuta `python -m datos.validar_misiones`
-   para ver si el simulador las reproduce.
-2. Si de alguna misión conoces **todos** los campos del esquema de `dataset_simulado.csv`
-   (incluida la fase de la Luna), ponlos en `datos/misiones_reales_entrenamiento.csv` con esas
-   mismas columnas: `python -m ia.entrenamiento` los mezclará con las simulaciones.
-
-Los datos públicos de misiones rara vez incluyen la fase de la Luna ni el ángulo del impulso,
-por lo que el uso más realista de los datos reales es la validación del simulador (punto 1).
 
 ## Limitaciones conocidas
 
@@ -137,6 +122,3 @@ por lo que el uso más realista de los datos reales es la validación del simula
   elegiría un punto más centrado de la ventana.
 - Para tiempos máximos muy cortos la ventana se vuelve muy estrecha (de ~1° o menos).
 - Fuera de los rangos de la tabla el modelo no ha sido entrenado y no se admiten en la interfaz.
-- La interfaz PySide6 está escrita pero **no se ejecutó** durante el desarrollo (el entorno no
-  tenía PySide6); el resto (física, IA, validación, gráficas) sí se probó de punta a punta con
-  `python main.py --demo`. Si al abrir la ventana aparece algún error, es lo primero a revisar.
