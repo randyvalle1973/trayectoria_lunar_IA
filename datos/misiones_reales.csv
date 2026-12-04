@@ -1,0 +1,8 @@
+# DATOS REALES DE MISIONES - PLANTILLA PARA COMPLETAR POR EL USUARIO
+# Estos valores son SOLO ORDENES DE MAGNITUD tipicos de la literatura (transferencia
+# directa tipo Apolo). NO son datos verificados: reemplazalos/agregalos con cifras
+# de fuentes oficiales (NASA, ESA, JAXA, CNSA...) antes de citarlos en el trabajo.
+# Columnas: mision, altitud_km (orbita de estacionamiento), dv_tli_kms (impulso de
+# inyeccion translunar), tiempo_a_luna_dias (hasta llegar a la region lunar), fuente
+mision,altitud_km,dv_tli_kms,tiempo_a_luna_dias,fuente
+Apolo (transferencia directa tipica),185,3.13,3.0,ORDEN DE MAGNITUD - verificar con fuente oficial
